@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying manuscript and Zenodo release."
+title: "Predicting functional network membership from static gene expression in mice and humans: Analysis and Figure Suite (v12)"
+version: "1.0.0"
+date-released: "2026-12-15"
+license: MIT
+authors:
+  - family-names: "Liu"
+    given-names: "Zhuang"
+  - family-names: "Zhao"
+    given-names: "Ziyue"
+  - family-names: "Wang"
+    given-names: "Jie"
+repository-code: "https://github.com/wulala-aichi/SEFB"
+keywords:
+  - imaging transcriptomics
+  - resting-state fMRI
+  - spatial transcriptomics
+  - MERFISH
+  - Allen Human Brain Atlas
+  - spatial null models
